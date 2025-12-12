@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Escape The Room — Mini Game</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="game">
+    <header>
+      <h1>Escape the Room</h1>
+      <div class="hud">
+        <div id="timer">Time: 03:00</div>
+        <div id="message" class="message"></div>
+      </div>
+    </header>
+
+    <main>
+      <div class="room">
+        <!-- Visual room: simple shapes, hotspots overlay -->
+        <div class="wall"></div>
+
+        <!-- Hotspots -->
+        <button class="hotspot" id="hotspot-note" style="left:12%; top:40%;">Note</button>
+        <button class="hotspot" id="hotspot-sofa" style="left:60%; top:55%;">Sofa</button>
+        <button class="hotspot" id="hotspot-chest" style="left:75%; top:22%;">Chest</button>
+        <button class="hotspot" id="hotspot-door" style="left:88%; top:12%;">Door</button>
+      </div>
+
+      <aside class="sidebar">
+        <h2>Inventory</h2>
+        <div id="inventory" class="inventory"></div>
+        <div class="controls">
+          <button id="inspectBtn">Inspect</button>
+          <button id="useBtn">Use</button>
+          <button id="restartBtn">Restart</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Modal / prompts -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+      <div class="modal-actions">
+        <button id="modal-close">Close</button>
+        <button id="modal-action" class="primary hidden">Action</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 
